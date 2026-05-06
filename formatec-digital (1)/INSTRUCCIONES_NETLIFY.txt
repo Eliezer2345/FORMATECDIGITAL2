@@ -1,0 +1,18 @@
+FORMATEC DIGITAL - LISTO PARA NETLIFY
+
+1. Abre CMD dentro de esta carpeta.
+2. Ejecuta:
+   npm install
+   npm run build
+
+3. Cuando termine, sube a Netlify Drop la carpeta:
+   dist\app\browser
+
+IMPORTANTE:
+- No subas node_modules.
+- No subas el ZIP completo a Netlify Drop.
+- Sube solo la carpeta browser que contiene index.html.
+
+Admin:
+- Entra con un correo que contenga admin, por ejemplo admin@imperio.com o admin@formatec.com.
+- Si no aparece el panel, entra a /admin o /#/admin según cómo esté publicada la página.
